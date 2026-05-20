@@ -11,7 +11,15 @@ int[] notas = new int[25];
 /*Agregar*/
 
 //Mostrar
+Console.WriteLine("Mostrar notas");
+for(int i =0; i < 25; i++)
+{
+    if(notas [i] < 70) Console.ForegroundColor = ConsoleColor.Red;
+    else Console.ForegroundColor = ConsoleColor.Green;
+    Console.WriteLine($"Nota {i + 1}: {notas[i]}");
+    Console.ResetColor();
+}
 
 //3 primeros lugares
 
-//Mostrar descendenete
+//Mostrar descendnte
