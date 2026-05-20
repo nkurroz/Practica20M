@@ -13,5 +13,16 @@ int[] notas = new int[25];
 //Mostrar
 
 //3 primeros lugares
-
+for (int i =0; i < notas.Length; i++)
+{
+    for (int j = 0; j < notas.Length - 1; j++)
+    {
+        if (notas[j] < notas[j + 1])
+        {
+            int temp = notas[j];
+            notas[j] = notas[j + 1];
+            notas[j + 1] = temp;
+        }
+    }
+}
 //Mostrar descendenete
